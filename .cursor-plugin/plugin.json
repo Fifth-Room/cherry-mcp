@@ -1,0 +1,22 @@
+{
+  "name": "cherry",
+  "displayName": "Cherry eSIM",
+  "version": "1.0.0",
+  "description": "Cherry eSIM travel data plans for 100+ destinations: search destinations and plans, see prices in PHP and USD, check a phone, get install steps, FAQs and policies. No sign-in.",
+  "author": {
+    "name": "Cherry eSIM",
+    "email": "esim.support@cherryroam.com.ph"
+  },
+  "homepage": "https://esim.cherryroam.com.ph",
+  "repository": "https://github.com/Fifth-Room/cherry-mcp",
+  "license": "MIT",
+  "keywords": [
+    "travel esim",
+    "esim",
+    "roaming",
+    "philippines",
+    "shopping",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}

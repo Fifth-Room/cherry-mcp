@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cherry",
+  "version": "1.0.0",
+  "description": "Cherry eSIM travel data plans for 100+ destinations: search destinations and plans, see prices in PHP and USD, check a phone, get install steps, FAQs and policies. No sign-in.",
+  "author": {
+    "name": "Cherry Roam",
+    "email": "esim.support@cherryroam.com.ph",
+    "url": "https://esim.cherryroam.com.ph"
+  },
+  "homepage": "https://esim.cherryroam.com.ph",
+  "repository": "https://github.com/Fifth-Room/cherry-mcp",
+  "license": "MIT",
+  "keywords": [
+    "esim",
+    "travel-esim",
+    "travel",
+    "data-plans",
+    "roaming",
+    "philippines",
+    "shopping",
+    "mcp"
+  ],
+  "extensions": {
+    "ph.com.cherryroam.esim": {
+      "mcp": {
+        "public": "https://esim.cherryroam.com.ph/mcp"
+      },
+      "llms": "https://esim.cherryroam.com.ph/llms.txt"
+    }
+  }
+}

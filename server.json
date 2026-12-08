@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ph.com.cherryroam.esim/mcp",
+  "title": "Cherry eSIM",
+  "description": "Search travel eSIM plans, check a phone and get install help at Cherry eSIM.",
+  "version": "1.0.0",
+  "websiteUrl": "https://esim.cherryroam.com.ph",
+  "repository": {
+    "url": "https://github.com/Fifth-Room/cherry-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://esim.cherryroam.com.ph/mcp"
+    }
+  ]
+}

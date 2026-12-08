@@ -1,0 +1,103 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cherry",
+  "version": "1.0.0",
+  "description": "Cherry eSIM travel data plans for 100+ destinations: search destinations and plans, see prices in PHP and USD, check a phone, get install steps, FAQs and policies. No sign-in.",
+  "author": {
+    "name": "Cherry eSIM",
+    "email": "esim.support@cherryroam.com.ph",
+    "url": "https://esim.cherryroam.com.ph"
+  },
+  "homepage": "https://esim.cherryroam.com.ph",
+  "keywords": [
+    "esim",
+    "travel esim",
+    "roaming",
+    "philippines",
+    "shopping"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cherry eSIM",
+        "shortDescription": "Travel eSIM plans, phone check and install help",
+        "longDescription": "Cherry eSIM travel data plans for 100+ destinations: find a destination, compare plans by days, data and price, check that a phone supports eSIM, and get install steps, FAQs and policies.\n\nExamples:\n- \"Which Cherry eSIM plan should I get for 7 days in Japan with about 10GB?\"\n- \"Does my iPhone 15 work with Cherry eSIM, and how do I install it?\"\n- \"What is the cheapest Cherry eSIM for a week in Europe?\"\n\nThe app is read-only. It does not place orders or take payment; you buy on esim.cherryroam.com.ph.",
+        "developerName": "Cherry eSIM",
+        "category": "Travel",
+        "capabilities": [],
+        "websiteURL": "https://esim.cherryroam.com.ph",
+        "supportURL": "https://esim.cherryroam.com.ph/faqs/customer-support",
+        "privacyPolicyURL": "https://esim.cherryroam.com.ph/privacy-policy",
+        "termsOfServiceURL": "https://esim.cherryroam.com.ph/terms-conditions",
+        "defaultPrompt": [
+          "Which Cherry eSIM plan should I get for 7 days in Japan with about 10GB?",
+          "Does my iPhone 15 work with Cherry eSIM, and how do I install it?",
+          "What is the cheapest Cherry eSIM for a week in Europe?"
+        ],
+        "brandColor": "#B1103A",
+        "brandColorDark": "#B1103A",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png",
+        "screenshots": []
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find plans for a trip",
+              "prompt": "Which Cherry eSIM plan should I get for 7 days in Japan with about 10GB?",
+              "tools_triggered": "search_destinations, search_plans",
+              "expected_behavior": "Lists matching Japan plans with data, days and price in PHP or USD, and links the destination page."
+            },
+            {
+              "description": "Compare destinations",
+              "prompt": "What does Cherry eSIM cover in Europe and what is the cheapest plan?",
+              "tools_triggered": "search_destinations, get_destination",
+              "expected_behavior": "Names the regional plan, the countries it covers and the price range."
+            },
+            {
+              "description": "Phone check",
+              "prompt": "Does an iPhone 15 work with Cherry eSIM?",
+              "tools_triggered": "check_device",
+              "expected_behavior": "Says the iPhone 15 is on the eSIM list."
+            },
+            {
+              "description": "Install help",
+              "prompt": "How do I install my Cherry eSIM on an Android phone?",
+              "tools_triggered": "get_install_guide",
+              "expected_behavior": "Gives the Android steps and says the plan starts on arrival."
+            },
+            {
+              "description": "Refund policy",
+              "prompt": "Can I get a refund on a Cherry eSIM I have not installed?",
+              "tools_triggered": "get_store_policies",
+              "expected_behavior": "Answers from the refund policy and gives the support contact. Does not promise a refund."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Tokyo tomorrow?"
+            },
+            {
+              "description": "Local number",
+              "prompt": "Sign me up for a Philippine postpaid plan."
+            },
+            {
+              "description": "Order placement",
+              "prompt": "Charge my card and buy the eSIM now."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release. No sign-in needed."
+      }
+    }
+  }
+}

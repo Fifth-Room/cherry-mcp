@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "cherry": {
+      "type": "http",
+      "url": "https://esim.cherryroam.com.ph/mcp"
+    }
+  }
+}

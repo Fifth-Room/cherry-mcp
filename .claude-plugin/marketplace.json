@@ -1,0 +1,15 @@
+{
+  "name": "cherry",
+  "description": "Search travel eSIM plans, check a phone and get install help at Cherry eSIM.",
+  "owner": {
+    "name": "Cherry eSIM",
+    "url": "https://esim.cherryroam.com.ph"
+  },
+  "plugins": [
+    {
+      "name": "cherry",
+      "source": "./",
+      "description": "Search travel eSIM plans, check a phone and get install help at Cherry eSIM."
+    }
+  ]
+}
